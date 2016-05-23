@@ -1,5 +1,5 @@
 Day 1
-=====
+-----
 
 On my first Day in the project, I organized myself with informations about the game and made some notes about my goals, motivation and already saved some thoughts about the game.
 
