@@ -16,3 +16,11 @@ Today I made a project in PyCharm and filled it with some files. Right now, ther
 When I think my notes are correct, I will post it here later.
 
 See you soon
+
+
+Day 3
+-----
+
+Yesterday I printed out the whole rules of the game, because I reaalized that I missed some important rules in my thoughts. So I read the whole rulebook today and made a technical summary about the beginning, the game play and the different rules. Now I have a great overview about the game and have already some thoughts about the required parts in the implementations and algorithms.
+
+Have a nice day and a long weekend :)
