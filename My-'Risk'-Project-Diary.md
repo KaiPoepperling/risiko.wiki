@@ -24,3 +24,13 @@ Day 3
 Yesterday I printed out the whole rules of the game, because I reaalized that I missed some important rules in my thoughts. So I read the whole rulebook today and made a technical summary about the beginning, the game play and the different rules. Now I have a great overview about the game and have already some thoughts about the required parts in the implementations and algorithms.
 
 Have a nice day and a long weekend :)
+
+
+Day 4
+-----
+
+Have a nice start into the week. Today I collected all my information together and thought about the technologies I will use. For example, there are 42 country and 14 goals cards. The content of the cards is everytime the same. So I would load them from a JSON file and how should be the first version of the game. I think for the beginning I will start and handle the game about the console. With 6 countries on 2 continents.
+
+A documentation about my thoughts and about my summary about the game will coming soon.
+
+Tomorrow I will start with the implementation with parts of the game.
