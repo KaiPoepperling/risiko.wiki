@@ -34,3 +34,11 @@ Have a nice start into the week. Today I collected all my information together a
 A documentation about my thoughts and about my summary about the game will coming soon.
 
 Tomorrow I will start with the implementation with parts of the game.
+
+
+Day 5
+-----
+
+Today I started to implement a few things. Just for the cards but its a beginning. Add 2 JSON-Files for the regions and the goals cards. Now I just need a to read it and initialize that.
+
+Tomorrow I will load all cards into the game and after this, I will implement the regions, continents and map.
