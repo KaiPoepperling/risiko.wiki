@@ -42,3 +42,14 @@ Day 5
 Today I started to implement a few things. Just for the cards but its a beginning. Add 2 JSON-Files for the regions and the goals cards. Now I just need a to read it and initialize that.
 
 Tomorrow I will load all cards into the game and after this, I will implement the regions, continents and map.
+
+
+Day 6
+-----
+
+Hello :-). Let the coding begin. I implemented some thoughts about the cards, but I realized very fast that I wanna see what my code can do. So I added the map structure with region, continents and world for the goal that I can simulate an easy fight in console very soon.
+
+Day 7
+-----
+
+Welcome Back!!! With new motivation I started with the end of yesterday and fixed a check-method in continents-class. After this, I wrote an unittest for this, because I wanted to know that I did it right. Finally it worked all successfully, so I could continue with my goal to simulate a fight. I implemented the region, continent and world. The world should be the instance with u can candle all regions, continents and world himself. For this reason, I implemented a world factory so u handle the whole world with one world instance. After this I just created the BattleManager and wrote some thoughts of methods in the class but without code. I will continue at the latest on monday. Wish U all a nice weekend!!!
