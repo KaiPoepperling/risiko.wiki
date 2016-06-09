@@ -49,7 +49,19 @@ Day 6
 
 Hello :-). Let the coding begin. I implemented some thoughts about the cards, but I realized very fast that I wanna see what my code can do. So I added the map structure with region, continents and world for the goal that I can simulate an easy fight in console very soon.
 
+
 Day 7
 -----
 
 Welcome Back!!! With new motivation I started with the end of yesterday and fixed a check-method in continents-class. After this, I wrote an unittest for this, because I wanted to know that I did it right. Finally it worked all successfully, so I could continue with my goal to simulate a fight. I implemented the region, continent and world. The world should be the instance with u can candle all regions, continents and world himself. For this reason, I implemented a world factory so u handle the whole world with one world instance. After this I just created the BattleManager and wrote some thoughts of methods in the class but without code. I will continue at the latest on monday. Wish U all a nice weekend!!!
+
+
+Day 8
+-----
+
+Hi. My plan today was to make prograss with the BattleManager. My goal for the next days is to simulate a little fight. In first case one region against another in a dice battle. The second case should count the units of the region and the third case should be a battle with fighting, losing units and conquering regions. For reaching my goals, I created a dice method which returns two lists, one list with the dice results of the attacker and one with the result of the defender. This method is dynamic so that u can give the number of dice of each side. Besides, the method returns a reverse sorted list, so that u can easily calculate the casualties of each side. This will be my next step. For making sure, that my code works, I am writing unittest next to the code.
+
+
+Day 9
+-----
+
